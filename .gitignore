@@ -1,0 +1,136 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# -------------------------------
+### STS ###
+# -------------------------------
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# -------------------------------
+### IntelliJ IDEA ###
+# -------------------------------
+.idea
+*.iws
+*.iml
+*.ipr
+
+# -------------------------------
+### NetBeans ###
+# -------------------------------
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# -------------------------------
+### VS Code ###
+# -------------------------------
+.vscode/
+
+# -------------------------------
+# OS files
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# IDEs & Editors
+# -------------------------------
+.vscode/
+.idea/
+*.iml
+
+# -------------------------------
+# Java / Spring Boot
+# -------------------------------
+target/
+bin/
+build/
+*.class
+*.log
+
+# Maven
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+.settings/
+.classpath
+.project
+
+# Gradle
+.gradle/
+build/
+
+# -------------------------------
+# Node.js / Angular / React
+# -------------------------------
+node_modules/
+dist/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# -------------------------------
+# Python (if using scripts)
+# -------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env/
+
+# -------------------------------
+# Docker
+# -------------------------------
+*.pid
+*.seed
+*.pid.lock
+
+# -------------------------------
+# Logs & Temp
+# -------------------------------
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# -------------------------------
+# Environment / Secrets
+# -------------------------------
+.env
+*.env.local
+application.properties
+application.yml
+application-*.yml
+application-*.properties
+
+# -------------------------------
+# Coverage / Reports
+# -------------------------------
+coverage/
+*.lcov
+reports/
+test-output/
+
+# -------------------------------
+# Other
+# -------------------------------
+*.zip
+*.tar.gz
+*.rar
